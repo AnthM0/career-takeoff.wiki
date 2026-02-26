@@ -31,6 +31,10 @@ This is where I should write out the testing steps that I should take before a c
 - [ ] Click on the "+" button in a lane, enter a unique name, enter just an start date, click Save
 -> Entry is created with that name and start date
 
+- [ ] Click on the "+" button in a lane, enter a unique name, enter just an end date, click Save
+-> Entry is created, but only end date is shown
+
+### Custom Entry Fields
 - [ ] Click on the "+" button in a lane, enter a unique name, enter create a new field, enter information for that field, click Save
 -> Entry is created with that name and start date
 
