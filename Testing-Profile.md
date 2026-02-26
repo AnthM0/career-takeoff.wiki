@@ -1,7 +1,7 @@
 This is where I should write out the testing steps that I should take before a commit. We are progressing further and further and so we should try to test things more completely.
 
 # Homepage Tests
--[ ] Click on the "Resume Engine" button
+-[] Click on the "Resume Engine" button
 -> Goes to "Resume Engine" page
 
 # Resume Engine Tests
